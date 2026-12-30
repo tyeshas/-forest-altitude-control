@@ -25,6 +25,7 @@ setup(
    entry_points={
     'console_scripts': [
         'altitude_pid = forest_altitude_control.altitude_pid_node:main',
+	'autonomous_navigation = forest_altitude_control.autonomous_navigation_node:main',
   	  ],
 	},
 )
