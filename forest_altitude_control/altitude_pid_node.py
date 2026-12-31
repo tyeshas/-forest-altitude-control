@@ -351,9 +351,7 @@ class AltitudePID(Node):
         if armed and not offboard_active:
             return
 
-        # ==========================
         # CUSTOM PID CONTROLLER
-        # ==========================
 
         p_term = self.kp * error
 
